@@ -1,0 +1,24 @@
+.outer-loader {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #1E293B;
+}
+
+.loader-fade-in {
+  animation: home-fade-in 3s;
+}
+
+@keyframes home-fade-in {
+  0% {
+    opacity: 0;
+    filter: blur(1px);
+    transform: translateY(0);
+  }
+  100% {
+    opacity: 1;
+    filter: blur(0);
+    transform: translateY(0);
+  }
+}
